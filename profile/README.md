@@ -6,7 +6,7 @@
 
 Dookapedia is a community dedicated to ferret education.
 
-We hope to improve the lives of all ferrets under our influence, and to celebrate all aspects of these beautiful animals.
+We strive to improve the lives of all ferrets under our influence, and to celebrate all aspects of these beautiful animals.
 
 All are welcome to the Dookapedia community, whether you own a business of ferrets, are looking to become the boss of your own business, or if you're just interested in ferrets!
 
