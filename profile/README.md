@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://bear-images.sfo2.cdn.digitaloceanspaces.com/dookapedia/dookapedia-banner-background-1920x320.png" alt="Dookapedia" width="100%">
+  <img src="https://bear-images.sfo2.cdn.digitaloceanspaces.com/dookapedia/dookapedia-banner-gridded_background-1920x320.png" alt="Dookapedia" width="100%">
 </div>
 
 ## Hello!
